@@ -1,0 +1,13 @@
+[
+  {
+    "workflow_name": "Meeting Summarizer",
+    "steps": [
+      {
+        "type": "summarize_text"
+      },
+      {
+        "type": "generate_tasks"
+      }
+    ]
+  }
+]
